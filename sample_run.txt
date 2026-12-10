@@ -1,0 +1,23 @@
+===== STUDENT MARKS MANAGEMENT SYSTEM =====
+1. Display all students
+2. Add a student
+3. Search student by roll number
+4. Analyze class performance
+5. Save records
+0. Exit
+
+========== CLASS ANALYSIS ==========
+Number of students       : 10
+Class average percentage : 78.13%
+Highest percentage       : 94.00%
+Lowest percentage        : 52.00%
+Students passed all      : 9
+Students needing support : 1
+Topper                   : Sara Khan
+Lowest performer         : Arjun Das
+
+Subject-wise averages:
+Python         : 76.50
+Mathematics    : 77.60
+AI_DS          : 80.30
+====================================
